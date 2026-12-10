@@ -106,5 +106,16 @@
   "errors": {
     "notFound": "{cmd}: command not found.\nType 'man' for the command list.",
     "projectNotFound": "Project not found: {name}.\nType 'projects' to see all projects."
+  },
+  "win": {
+    "files": {
+      "switchLinux": "Switch to Linux (RECOMMENDED)",
+      "cyclingStory": "cycling_story.txt",
+      "tech": "tech_stack.txt",
+      "desc": "description.txt"
+    },
+    "back": "Back",
+    "downloadCv": "Download CV_Simone.jpeg",
+    "download": "Download"
   }
 }

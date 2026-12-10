@@ -106,5 +106,16 @@
   "errors": {
     "notFound": "{cmd}: comando non trovato.\nDigita 'man' per la lista dei comandi.",
     "projectNotFound": "Progetto non trovato: {name}.\nDigita 'projects' per vedere l'elenco completo."
+  },
+  "win": {
+    "files": {
+      "switchLinux": "Passa a Linux (CONSIGLIATO)",
+      "cyclingStory": "storia_ciclismo.txt",
+      "tech": "linguaggi_usati.txt",
+      "desc": "descrizione.txt"
+    },
+    "back": "Indietro",
+    "downloadCv": "Scarica CV_Simone.jpeg",
+    "download": "Scarica"
   }
 }
