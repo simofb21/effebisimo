@@ -1,7 +1,7 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: ['@nuxtjs/i18n'],
+  modules: ['@nuxtjs/i18n','@vercel/analytics'],
   css: ['~/assets/terminal.css'],
   i18n: {
     defaultLocale: 'it',
